@@ -354,7 +354,7 @@ shinyUI(navbarPage(title=div(img(src="logo-none.png"), "octoFLUshow"),
 
   #if (FALSE) { # disabled
   navbarMenu(
-    "Phylogenetic Trees",
+    "Phylogenetic trees",
     tabPanel(
       "H1",
       fluidPage(
