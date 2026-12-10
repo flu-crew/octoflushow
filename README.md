@@ -2,7 +2,7 @@
 Influenza A virus (IAV) is passively surveilled in swine in the United States through a U.S. Department of Agriculture administered surveillance system. We present an interactive Web tool to visualize and explore trends in the genetic and geographic diversity of IAV derived from the surveillance system.
 
 **December 10, 2026**</br>
-*The SCINet public facing interface is temporarily undergoing maintenance.*</br>
+*The SCINet public facing website is temporarily undergoing maintenance.*</br>
 Please contact Tavis Anderson for addtional details, or install a local version of the app.
 
 **If you use octoflushow, please cite it as:**</br>
