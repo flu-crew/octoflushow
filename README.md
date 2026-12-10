@@ -1,13 +1,13 @@
 # octoflushow: an Interactive Tool Describing Spatial and Temporal Trends in the Genetic Diversity of Influenza A Virus in U.S. Swine
 Influenza A virus (IAV) is passively surveilled in swine in the United States through a U.S. Department of Agriculture administered surveillance system. We present an interactive Web tool to visualize and explore trends in the genetic and geographic diversity of IAV derived from the surveillance system.
 
-**If you use octoflushow, please cite it as:**</br>
-*Arendsee ZW, Chang J, Hufnagel DE, Markin A, Janas-Martindale A, Vincent AL, Anderson TK. 2021. octoFLUshow: an Interactive Tool Describing Spatial and Temporal Trends in the Genetic Diversity of Influenza A Virus in U.S. Swine. Microbiol Resour Announc 10:e01081-21.
-[doi: 10.1128/MRA.01081-21](https://doi.org/10.1128/MRA.01081-21)*
-
 **December 10, 2026**</br>
 *The SCINet public facing interface is temporarily undergoing maintenance.*</br>
 Please contact Tavis Anderson for addtional details, or install a local version of the app.
+
+**If you use octoflushow, please cite it as:**</br>
+*Arendsee ZW, Chang J, Hufnagel DE, Markin A, Janas-Martindale A, Vincent AL, Anderson TK. 2021. octoFLUshow: an Interactive Tool Describing Spatial and Temporal Trends in the Genetic Diversity of Influenza A Virus in U.S. Swine. Microbiol Resour Announc 10:e01081-21.
+[doi: 10.1128/MRA.01081-21](https://doi.org/10.1128/MRA.01081-21)*
 
 
 ## Installation
